@@ -1,5 +1,3 @@
-# Adding a new backend #
-
 To add a new type of Cloud Service into the backend , have a look at the ```backend/documentHandler/abstractDocumentHandler``` Class.
 You can implement a serialization of this Class into a unique file e.g. ```myHandler.php``` and follow the internal structure of function calls of the ```backend/requestHandler.php``` to automatically merge the results with any other documentHandler you want to use. This merging process is done by the ```documentHandlerMain``` Class.
 
